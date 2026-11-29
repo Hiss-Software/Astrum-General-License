@@ -1,0 +1,126 @@
+Astrum General License v1.0 (AGL-1.0)
+
+Copyright (c) 2026 Hiss-Software
+https://github.com/Hiss-Software/Astrum-General-License
+
+0. Definitions.
+   "Software" means the software, source code, and documentation
+   distributed under this License by the copyright holder.
+   "Derivative Product" means any work, program, or product that
+   contains a Substantial Portion of the Software or is a fork or
+   modification of it.
+   "Substantial Portion" means the whole Software, or more than five
+   percent (5%) of its source code, measured in lines of source code,
+   or any source file or functional module containing executable code
+   of the Software, whether in source or object form.
+   "Library" means software intended to be used as a component,
+   dependency, or embedded part of other software rather than run
+   directly by end users.
+   "End-User Product" means any application, tool, or service
+   distributed to end users to be used directly, as opposed to being
+   used as a component of other software.
+   Sections 3 and 4 of this License apply to a Derivative Product
+   only if it contains a Substantial Portion of the Software.
+   Section 5 applies to every Derivative Product, including any fork
+   or modification of the Software regardless of the size of the
+   changes.
+
+1. Grant.
+   Permission is hereby granted, free of charge, to any person
+   obtaining a copy of the Software, to use, copy, modify, merge,
+   publish, distribute, sublicense, and/or sell copies of the
+   Software, and to permit persons to whom the Software is furnished
+   to do so, subject to the conditions of this License.
+   No rights are granted except those expressly stated in this
+   License. Nothing in this License grants any trademark rights or
+   any patent license of any kind.
+
+2. Freedom of derivatives.
+   You are NOT required to open-source your modifications, forks, or
+   Derivative Products, and you are NOT required to share any
+   revenue. Everything you build with or from the Software is yours.
+
+3. Attribution.
+   You MUST retain the copyright notice and the link to the original
+   repository in the source code of all copies and Derivative
+   Products containing a Substantial Portion of the Software.
+   If you distribute the Software or a Derivative Product in object
+   or compiled form, you MUST include the copyright notice and the
+   link to the original repository in the accompanying documentation
+   or in a file commonly named NOTICE.
+
+4. Visible credit.
+   If you distribute to third parties an application or other
+   End-User Product that contains a Substantial Portion of the
+   Software, you MUST include a credit visible to the end user --
+   on the "About" screen or in the product documentation -- naming
+   the original author and linking to the original repository.
+   If the Software is a Library, this Section applies only when the
+   Library itself, or a product containing it, is distributed to end
+   users; a credit in the documentation, NOTICE file, or "About"
+   screen of the host product is sufficient.
+   If you make the Software available over a network as part of a
+   service, without distributing copies, no credit is required,
+   although it is appreciated.
+
+5. Honest naming.
+   You MUST NOT name, brand, or market a Derivative Product in a way
+   that reasonably implies it is the original Software, or is
+   endorsed by or produced by the original author. Your product must
+   bear a name clearly distinguishable from the name of the original
+   Software by an average user.
+   This Section does not apply to the Successor declared under
+   Section 6, who may identify their fork as the official
+   continuation of the original project using the original project's
+   name, provided they do not claim to be the original author.
+
+6. Succession.
+   If the original repository has had no publicly visible commit and
+   no public release published in the original repository for
+   twenty-four (24) consecutive months, the maintainer of the
+   publicly available fork with the greatest number of commits in
+   the preceding ninety (90) days, and with at least one commit in
+   that period, may publicly declare their fork the official
+   successor of the project ("the Successor") by a notice in its
+   README. If several forks meet these criteria, the fork that
+   publicly declared successorship first prevails.
+   Succession means only that the Successor is recognized as the
+   publicly maintained continuation of the project and may assume
+   the attribution role of Section 4 with respect to its own future
+   versions. The copyright notice of the original author remains in
+   the source code as required by Section 3. Succession does NOT
+   transfer copyright, trademarks, or any rights of the original
+   author.
+   The original author may retake successorship at any time by
+   publishing at least one public commit or release in the original
+   repository.
+
+7. Contributions.
+   Any contribution submitted to the original repository under this
+   License is licensed to the copyright holder and to all recipients
+   under the terms of this License. Contributors retain copyright to
+   their contributions unless stated otherwise in writing.
+
+8. Versions.
+   The copyright holder may publish new versions of this License.
+   Software distributed under a given version of this License remains
+   under that version; recipients may choose to keep that version and
+   are never required to adopt a newer one. Versions whose number is
+   not yet released cannot be applied retroactively.
+
+9. Warranty and liability.
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER
+   BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+10. Governing law.
+    This License is governed by the laws of the Russian Federation.
+    Any dispute shall be resolved in the court at the location of the
+    original copyright holder. If any provision of this License is
+    held invalid or unenforceable, it shall be severed, and the
+    remaining provisions shall remain in full force.
