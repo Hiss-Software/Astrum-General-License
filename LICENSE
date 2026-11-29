@@ -1,4 +1,4 @@
-Astrum General License v1.0 (AGL-1.0)
+Astrum General License v1.1 (AGL-1.1)
 
 Copyright (c) 2026 Hiss-Software
 https://github.com/Hiss-Software/Astrum-General-License
@@ -19,11 +19,12 @@ https://github.com/Hiss-Software/Astrum-General-License
    "End-User Product" means any application, tool, or service
    distributed to end users to be used directly, as opposed to being
    used as a component of other software.
-   Sections 3 and 4 of this License apply to a Derivative Product
-   only if it contains a Substantial Portion of the Software.
-   Section 5 applies to every Derivative Product, including any fork
-   or modification of the Software regardless of the size of the
-   changes.
+   Section 3 applies to every copy of the Software, whether or not it
+   forms part of a Derivative Product. Sections 3 and 4 apply to a
+   Derivative Product only if it contains a Substantial Portion of the
+   Software. Section 5 applies to every Derivative Product, including
+   any fork or modification of the Software, regardless of the size of
+   the changes.
 
 1. Grant.
    Permission is hereby granted, free of charge, to any person
@@ -38,7 +39,8 @@ https://github.com/Hiss-Software/Astrum-General-License
 2. Freedom of derivatives.
    You are NOT required to open-source your modifications, forks, or
    Derivative Products, and you are NOT required to share any
-   revenue. Everything you build with or from the Software is yours.
+   revenue. Everything you build with or from the Software is yours,
+   subject to the conditions of this License.
 
 3. Attribution.
    You MUST retain the copyright notice and the link to the original
@@ -55,10 +57,10 @@ https://github.com/Hiss-Software/Astrum-General-License
    Software, you MUST include a credit visible to the end user --
    on the "About" screen or in the product documentation -- naming
    the original author and linking to the original repository.
-   If the Software is a Library, this Section applies only when the
-   Library itself, or a product containing it, is distributed to end
-   users; a credit in the documentation, NOTICE file, or "About"
-   screen of the host product is sufficient.
+   If the Software is a Library and is embedded in or used as a
+   dependency of another product, a credit in the documentation, in a
+   NOTICE file, or on the "About" screen of that host product is
+   sufficient.
    If you make the Software available over a network as part of a
    service, without distributing copies, no credit is required,
    although it is appreciated.
@@ -76,14 +78,14 @@ https://github.com/Hiss-Software/Astrum-General-License
 
 6. Succession.
    If the original repository has had no publicly visible commit and
-   no public release published in the original repository for
-   twenty-four (24) consecutive months, the maintainer of the
-   publicly available fork with the greatest number of commits in
-   the preceding ninety (90) days, and with at least one commit in
-   that period, may publicly declare their fork the official
-   successor of the project ("the Successor") by a notice in its
-   README. If several forks meet these criteria, the fork that
-   publicly declared successorship first prevails.
+   no public release in the original repository for twenty-four (24)
+   consecutive months, the maintainer of the publicly available fork
+   with the greatest number of commits in the preceding ninety (90)
+   days (at least one commit in that period) may publicly declare, by
+   a notice in the README of that fork, that fork the official
+   successor of the project ("the Successor"). If several forks meet
+   these criteria, the fork that publicly declared successorship
+   first prevails.
    Succession means only that the Successor is recognized as the
    publicly maintained continuation of the project and may assume
    the attribution role of Section 4 with respect to its own future
@@ -104,9 +106,10 @@ https://github.com/Hiss-Software/Astrum-General-License
 8. Versions.
    The copyright holder may publish new versions of this License.
    Software distributed under a given version of this License remains
-   under that version; recipients may choose to keep that version and
-   are never required to adopt a newer one. Versions whose number is
-   not yet released cannot be applied retroactively.
+   under that version; recipients may keep that version and are never
+   required to adopt a newer one. No version of this License applies
+   retroactively to Software distributed under a previously released
+   version.
 
 9. Warranty and liability.
    THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
@@ -120,7 +123,7 @@ https://github.com/Hiss-Software/Astrum-General-License
 
 10. Governing law.
     This License is governed by the laws of the Russian Federation.
-    Any dispute shall be resolved in the court at the location of the
+    Any dispute shall be resolved in a court at the location of the
     original copyright holder. If any provision of this License is
     held invalid or unenforceable, it shall be severed, and the
     remaining provisions shall remain in full force.
