@@ -1,4 +1,4 @@
-Astrum General License v1.1 (AGL-1.1)
+Astrum General License v1.2 (AGL-1.2)
 
 Copyright (c) 2026 Hiss-Software
 https://github.com/Hiss-Software/Astrum-General-License
@@ -9,10 +9,12 @@ https://github.com/Hiss-Software/Astrum-General-License
    "Derivative Product" means any work, program, or product that
    contains a Substantial Portion of the Software or is a fork or
    modification of it.
-   "Substantial Portion" means the whole Software, or more than five
-   percent (5%) of its source code, measured in lines of source code,
-   or any source file or functional module containing executable code
-   of the Software, whether in source or object form.
+   "Substantial Portion" means the whole Software, or any part of it
+   that is more than trivial, including any source file, functional
+   module, or set of files or modules containing executable code of
+   the Software, whether in source or object form. Portion size is
+   assessed by function and significance, not by a fixed percentage
+   of lines of code.
    "Library" means software intended to be used as a component,
    dependency, or embedded part of other software rather than run
    directly by end users.
@@ -21,10 +23,10 @@ https://github.com/Hiss-Software/Astrum-General-License
    used as a component of other software.
    Section 3 applies to every copy of the Software, whether or not it
    forms part of a Derivative Product. Sections 3 and 4 apply to a
-   Derivative Product only if it contains a Substantial Portion of the
-   Software. Section 5 applies to every Derivative Product, including
-   any fork or modification of the Software, regardless of the size of
-   the changes.
+   Derivative Product only if it contains a Substantial Portion of
+   the Software. Section 5 applies to every Derivative Product,
+   including any fork or modification of the Software, regardless of
+   the size of the changes.
 
 1. Grant.
    Permission is hereby granted, free of charge, to any person
@@ -33,8 +35,10 @@ https://github.com/Hiss-Software/Astrum-General-License
    Software, and to permit persons to whom the Software is furnished
    to do so, subject to the conditions of this License.
    No rights are granted except those expressly stated in this
-   License. Nothing in this License grants any trademark rights or
-   any patent license of any kind.
+   License, except to the extent a provision of this License
+   expressly grants such rights (including Section 6). Nothing in
+   this License grants trademark rights or a patent license of any
+   kind, except as expressly provided in Section 6.
 
 2. Freedom of derivatives.
    You are NOT required to open-source your modifications, forks, or
@@ -46,21 +50,27 @@ https://github.com/Hiss-Software/Astrum-General-License
    You MUST retain the copyright notice and the link to the original
    repository in the source code of all copies and Derivative
    Products containing a Substantial Portion of the Software.
+   If the original repository becomes unavailable, its address may be
+   replaced with the current official address of the project,
+   maintained by the copyright holder or by the Successor declared
+   under Section 6.
    If you distribute the Software or a Derivative Product in object
    or compiled form, you MUST include the copyright notice and the
-   link to the original repository in the accompanying documentation
-   or in a file commonly named NOTICE.
+   link (or current official address, as above) in the accompanying
+   documentation or in a file commonly named NOTICE.
 
 4. Visible credit.
    If you distribute to third parties an application or other
    End-User Product that contains a Substantial Portion of the
-   Software, you MUST include a credit visible to the end user --
-   on the "About" screen or in the product documentation -- naming
-   the original author and linking to the original repository.
+   Software, you MUST include a credit reasonably visible to the end
+   user -- for example, on an "About" screen, in a list of used
+   components, or in the product documentation -- naming the original
+   author and linking to the original repository or its current
+   official address.
    If the Software is a Library and is embedded in or used as a
    dependency of another product, a credit in the documentation, in a
-   NOTICE file, or on the "About" screen of that host product is
-   sufficient.
+   NOTICE file, in the list of used components, or on the "About"
+   screen of that host product is sufficient.
    If you make the Software available over a network as part of a
    service, without distributing copies, no credit is required,
    although it is appreciated.
@@ -78,30 +88,42 @@ https://github.com/Hiss-Software/Astrum-General-License
 
 6. Succession.
    If the original repository has had no publicly visible commit and
-   no public release in the original repository for twenty-four (24)
-   consecutive months, the maintainer of the publicly available fork
-   with the greatest number of commits in the preceding ninety (90)
-   days (at least one commit in that period) may publicly declare, by
-   a notice in the README of that fork, that fork the official
-   successor of the project ("the Successor"). If several forks meet
-   these criteria, the fork that publicly declared successorship
-   first prevails.
+   no public release for twenty-four (24) consecutive months, any
+   maintainer of a publicly available fork of the Software may
+   publicly declare, by a notice in the README of that fork, that
+   fork the official successor of the project ("the Successor").
+   If several forks have declared successorship, the fork whose
+   declaration appeared first prevails, unless its declaration is
+   withdrawn or that fork itself becomes publicly unavailable; in
+   that case the next earlier valid declaration prevails.
    Succession means only that the Successor is recognized as the
-   publicly maintained continuation of the project and may assume
-   the attribution role of Section 4 with respect to its own future
-   versions. The copyright notice of the original author remains in
+   publicly maintained continuation of the project. The Successor may
+   assume the attribution role of Section 4 with respect to its own
+   future versions, identify the fork as the official continuation of
+   the project, and use the original project's name as provided in
+   Section 5. The copyright notice of the original author remains in
    the source code as required by Section 3. Succession does NOT
-   transfer copyright, trademarks, or any rights of the original
-   author.
+   transfer copyright, trademarks, or any other rights of the
+   original author.
    The original author may retake successorship at any time by
    publishing at least one public commit or release in the original
-   repository.
+   repository or by publishing a public notice of retaking
+   successorship. Upon retaking, forks that previously declared
+   themselves the Successor MUST remove the original project's name
+   from their product name within ninety (90) days, unless the
+   original author consents otherwise in writing.
 
 7. Contributions.
    Any contribution submitted to the original repository under this
    License is licensed to the copyright holder and to all recipients
    under the terms of this License. Contributors retain copyright to
    their contributions unless stated otherwise in writing.
+   By submitting a contribution, the contributor grants the copyright
+   holder a perpetual, worldwide, irrevocable right to distribute and
+   sublicense that contribution, including as part of the Software
+   distributed under any version of this License or under any other
+   license chosen by the copyright holder, except that this grant
+   does not waive the contributor's own copyright.
 
 8. Versions.
    The copyright holder may publish new versions of this License.
